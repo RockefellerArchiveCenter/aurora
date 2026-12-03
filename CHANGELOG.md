@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.4.7](https://github.com/RockefellerArchiveCenter/aurora/compare/aurora-v4.4.6...aurora-v4.4.7) (2026-12-03)
+
+
+### Bug Fixes
+
+* update reading room hours in footer ([e91790d](https://github.com/RockefellerArchiveCenter/aurora/commit/e91790d598139ed9d129968656c76117fe940f01))
+
 ## [4.4.6](https://github.com/RockefellerArchiveCenter/aurora/compare/aurora-v4.4.5...aurora-v4.4.6) (2026-11-02)
 
 
