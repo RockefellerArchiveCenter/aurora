@@ -1,5 +1,15 @@
 # Changelog
 
+## [4.4.8](https://github.com/RockefellerArchiveCenter/aurora/compare/aurora-v4.4.7...aurora-v4.4.8) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([bda08ac](https://github.com/RockefellerArchiveCenter/aurora/commit/bda08ac245ddef428ac4687d6a941e9db64ef578))
+* **deps:** Scheduled dependency updates ([0960ed3](https://github.com/RockefellerArchiveCenter/aurora/commit/0960ed3f7c467865677ffcf988f99a3e45a09564))
+* revert pre-commit changes ([d63c1c6](https://github.com/RockefellerArchiveCenter/aurora/commit/d63c1c6d52a30da646ff1af4daae92a5470d1188))
+* update reading room hours in footer ([e91790d](https://github.com/RockefellerArchiveCenter/aurora/commit/e91790d598139ed9d129968656c76117fe940f01))
+
 ## [4.4.7](https://github.com/RockefellerArchiveCenter/aurora/compare/aurora-v4.4.6...aurora-v4.4.7) (2026-12-03)
 
 
